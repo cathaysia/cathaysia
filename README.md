@@ -77,7 +77,10 @@ Current interests:
 <details>
 <summary>Show tracked pull requests</summary>
 
-_No tracked open pull requests._
+| Item | Repository | Updated |
+| ---- | ---------- | ------- |
+| [chore(master): release 0.111.1 #492](https://github.com/xidl/xidl/pull/492) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-11-26 |
+| [feat(xidlc): add version lock and check commands #493](https://github.com/xidl/xidl/pull/493) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-11-26 |
 
 </details>
 
