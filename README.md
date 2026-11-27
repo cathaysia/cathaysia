@@ -79,8 +79,7 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [chore(master): release 0.111.1 #492](https://github.com/xidl/xidl/pull/492) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-11-26 |
-| [feat(xidlc): add version lock and check commands #493](https://github.com/xidl/xidl/pull/493) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-11-26 |
+| [chore(master): release 0.5.1 #18](https://github.com/0x8000/updater-plus/pull/18) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-11-26 |
 
 </details>
 
