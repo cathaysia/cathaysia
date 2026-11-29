@@ -79,8 +79,8 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [chore(master): release 0.115.0 #526](https://github.com/xidl/xidl/pull/526) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-11-28 |
-| [chore(master): release 0.5.1 #18](https://github.com/0x8000/updater-plus/pull/18) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-11-26 |
+| [chore(master): release 0.116.0 #528](https://github.com/xidl/xidl/pull/528) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-11-29 |
+| [chore(master): release 0.5.1 #18](https://github.com/0x8000/updater-plus/pull/18) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-11-29 |
 
 </details>
 
@@ -91,7 +91,6 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [\[FEATURE REQUEST\] xidlc: 支持可组合协议拓展包与最小代码生成元语 #524](https://github.com/xidl/xidl/issues/524) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-11-28 |
 | [Feature: resize TCP socket buffers after construction #1250](https://github.com/smoltcp-rs/smoltcp/issues/1250) | [smoltcp-rs/smoltcp](https://github.com/smoltcp-rs/smoltcp) | 2026-11-17 |
 | [select 必须要有 items 属性 #1](https://github.com/cathaysia/style/issues/1) | [cathaysia/style](https://github.com/cathaysia/style) | 2026-11-13 |
 | [问题 #27](https://github.com/xidl/codemode/issues/27) | [xidl/codemode](https://github.com/xidl/codemode) | 2026-11-13 |
