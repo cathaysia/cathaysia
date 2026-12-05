@@ -77,7 +77,9 @@ Current interests:
 <details>
 <summary>Show tracked pull requests</summary>
 
-_No tracked open pull requests._
+| Item | Repository | Updated |
+| ---- | ---------- | ------- |
+| [chore(master): release 0.6.0 #29](https://github.com/0x8000/updater-plus/pull/29) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-04 |
 
 </details>
 
@@ -88,6 +90,8 @@ _No tracked open pull requests._
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
+| [\[Downloader\] Single transient range error discards entire DiffSession and falls back to 100% full download #23](https://github.com/0x8000/updater-plus/issues/23) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-04 |
+| [\[Windows\] Hardcoded NSIS switches for all .exe installers, Job Object kill hazard with ShellExecuteW, and %TEMP% staging leak #22](https://github.com/0x8000/updater-plus/issues/22) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-04 |
 | [Feature: resize TCP socket buffers after construction #1250](https://github.com/smoltcp-rs/smoltcp/issues/1250) | [smoltcp-rs/smoltcp](https://github.com/smoltcp-rs/smoltcp) | 2026-11-17 |
 | [select 必须要有 items 属性 #1](https://github.com/cathaysia/style/issues/1) | [cathaysia/style](https://github.com/cathaysia/style) | 2026-11-13 |
 | [问题 #27](https://github.com/xidl/codemode/issues/27) | [xidl/codemode](https://github.com/xidl/codemode) | 2026-11-13 |
