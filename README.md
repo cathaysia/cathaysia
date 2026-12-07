@@ -79,6 +79,7 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
+| [docs(readme): add LLD layout anchoring guide for Rust ELF binaries #31](https://github.com/0x8000/updater-plus/pull/31) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-07 |
 | [chore(master): release 0.6.0 #29](https://github.com/0x8000/updater-plus/pull/29) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-04 |
 
 </details>
