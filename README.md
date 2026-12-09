@@ -80,7 +80,6 @@ Current interests:
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
 | [fix(parser): reject HTTP route path variables with segment affixes #534](https://github.com/xidl/xidl/pull/534) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-08 |
-| [fix(cli): stream deb repacking and rsyncable zip packing in bounded memory #37](https://github.com/0x8000/updater-plus/pull/37) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-08 |
 
 </details>
 
