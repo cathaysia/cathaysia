@@ -79,7 +79,7 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [fix(parser): reject HTTP route path variables with segment affixes #534](https://github.com/xidl/xidl/pull/534) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-08 |
+| [chore(master): release 0.117.0 #552](https://github.com/xidl/xidl/pull/552) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-16 |
 
 </details>
 
@@ -90,7 +90,6 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [\[BUG\] go-rest server generates invalid Gin routes for path segments with parameter affixes (e.g. /{id}:start) #533](https://github.com/xidl/xidl/issues/533) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-08 |
 | [\[CLI\] repack-deb performance: single-threaded level-9 DEFLATE adds 20–30s vs pigz on a 400 MiB CEF .deb #36](https://github.com/0x8000/updater-plus/issues/36) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-08 |
 | [\[Downloader\] Single transient range error discards entire DiffSession and falls back to 100% full download #23](https://github.com/0x8000/updater-plus/issues/23) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-04 |
 | [\[Windows\] Hardcoded NSIS switches for all .exe installers, Job Object kill hazard with ShellExecuteW, and %TEMP% staging leak #22](https://github.com/0x8000/updater-plus/issues/22) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-04 |
