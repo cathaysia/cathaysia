@@ -77,9 +77,7 @@ Current interests:
 <details>
 <summary>Show tracked pull requests</summary>
 
-| Item | Repository | Updated |
-| ---- | ---------- | ------- |
-| [chore(master): release 0.117.0 #552](https://github.com/xidl/xidl/pull/552) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-17 |
+_No tracked open pull requests._
 
 </details>
 
