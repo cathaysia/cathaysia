@@ -79,8 +79,7 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [chore(master): release 0.31.2 #167](https://github.com/cathaysia/crown/pull/167) | [cathaysia/crown](https://github.com/cathaysia/crown) | 2026-12-25 |
-| [chore(master): release 0.118.0 #559](https://github.com/xidl/xidl/pull/559) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-25 |
+| [ci(check-pr-target): set GH_REPO without checkout #614](https://github.com/xidl/xidl/pull/614) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-26 |
 
 </details>
 
