@@ -77,9 +77,7 @@ Current interests:
 <details>
 <summary>Show tracked pull requests</summary>
 
-| Item | Repository | Updated |
-| ---- | ---------- | ------- |
-| [ci(check-pr-target): set GH_REPO without checkout #614](https://github.com/xidl/xidl/pull/614) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-26 |
+_No tracked open pull requests._
 
 </details>
 
