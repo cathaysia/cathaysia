@@ -79,7 +79,7 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [feat(x509): add Go-modeled platform-cert OS trust store & verifier, enable vetted asm by default #176](https://github.com/cathaysia/crown/pull/176) | [cathaysia/crown](https://github.com/cathaysia/crown) | 2026-12-27 |
+| [feat(x509): add Go-modeled platform-cert OS trust store & verifier, enable vetted asm by default #176](https://github.com/cathaysia/crown/pull/176) | [cathaysia/crown](https://github.com/cathaysia/crown) | 2026-12-29 |
 
 </details>
 
