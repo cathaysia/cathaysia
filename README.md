@@ -79,7 +79,8 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [feat(x509): add Go-modeled platform-cert OS trust store & verifier, enable vetted asm by default #176](https://github.com/cathaysia/crown/pull/176) | [cathaysia/crown](https://github.com/cathaysia/crown) | 2026-12-29 |
+| [chore(master): release 0.35.0 #177](https://github.com/cathaysia/crown/pull/177) | [cathaysia/crown](https://github.com/cathaysia/crown) | 2026-12-30 |
+| [chore(main): release 0.4.0 #6](https://github.com/xidl/xidl-community/pull/6) | [xidl/xidl-community](https://github.com/xidl/xidl-community) | 2026-12-29 |
 
 </details>
 
