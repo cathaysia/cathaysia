@@ -79,10 +79,7 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [chore(main): release 0.2.1 #1](https://github.com/draki-apps/draki/pull/1) | [draki-apps/draki](https://github.com/draki-apps/draki) | 2026-12-31 |
-| [fix(jsonrpc): fix framing, streaming, transport, and codegen defects #626](https://github.com/xidl/xidl/pull/626) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-31 |
-| [feat: harden security, typed CryptoError, slim default features, and standardized C ABI #181](https://github.com/cathaysia/crown/pull/181) | [cathaysia/crown](https://github.com/cathaysia/crown) | 2026-12-31 |
-| [chore(master): release 0.35.1 #180](https://github.com/cathaysia/crown/pull/180) | [cathaysia/crown](https://github.com/cathaysia/crown) | 2026-12-30 |
+| [chore(main): release 0.2.3 #3](https://github.com/draki-apps/draki/pull/3) | [draki-apps/draki](https://github.com/draki-apps/draki) | 2027-01-01 |
 
 </details>
 
@@ -93,7 +90,9 @@ Current interests:
 
 | Item | Repository | Updated |
 | ---- | ---------- | ------- |
-| [\[BUG\] JSON-RPC framing, streaming, transport, and codegen defects #625](https://github.com/xidl/xidl/issues/625) | [xidl/xidl](https://github.com/xidl/xidl) | 2026-12-31 |
+| [arch: unify WASM plugin host with capability permissions, priority, interaction modes & action panel layout #12](https://github.com/draki-apps/spark/issues/12) | [draki-apps/spark](https://github.com/draki-apps/spark) | 2027-01-01 |
+| [feat: context-aware Git & GitHub repo actions (Finder/Terminal cwd, 3-tier auth, safe force-push confirmation) #10](https://github.com/draki-apps/spark/issues/10) | [draki-apps/spark](https://github.com/draki-apps/spark) | 2026-12-31 |
+| [feat: global single-letter marks (marks.nvim / Harpoon style) for files, folders, and apps #9](https://github.com/draki-apps/spark/issues/9) | [draki-apps/spark](https://github.com/draki-apps/spark) | 2026-12-31 |
 | [\[CLI\] repack-deb performance: single-threaded level-9 DEFLATE adds 20–30s vs pigz on a 400 MiB CEF .deb #36](https://github.com/0x8000/updater-plus/issues/36) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-08 |
 | [\[Downloader\] Single transient range error discards entire DiffSession and falls back to 100% full download #23](https://github.com/0x8000/updater-plus/issues/23) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-04 |
 | [\[Windows\] Hardcoded NSIS switches for all .exe installers, Job Object kill hazard with ShellExecuteW, and %TEMP% staging leak #22](https://github.com/0x8000/updater-plus/issues/22) | [0x8000/updater-plus](https://github.com/0x8000/updater-plus) | 2026-12-04 |
